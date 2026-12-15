@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alvin Apuada portfolio</title>
+<meta name="claude:search" content="Portfolio website of Alvin T. Apuada, an AI video creator and editor. Visitors read a short bio and watch sample vertical video ads grouped by type: UGC AI videos, lifestyle story ads, VSLs, character animation and podcast-style clips. Dark navy page with cream text, blue accents and a grid of 9:16 video cards. A personal showreel or work samples page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..900&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{ /* layout: left-aligned editorial column, ruled two-column rows, 9:16 video grid; one dark world */
+  --navy:#0B1F3A; --deep:#071527; --cream:#F6F5F0; --blue:#2F80ED; --mute:#93A6C2; --line:rgba(246,245,240,.16);
+  --display:"Archivo","Arial Narrow",Arial,sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--navy);color:var(--cream);font:400 17px/1.6 var(--body)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.eyebrow{font:600 13px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--deep);border-bottom:1px solid var(--line)}
+.hero .wrap{padding-top:28px;padding-bottom:72px}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font:600 15px/1 var(--mono)}
+.brand .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--blue);margin-left:3px}
+.brand nav{display:flex;gap:22px;flex-wrap:wrap}
+.brand nav a{text-decoration:none;color:var(--mute);font-weight:400}
+.brand nav a:hover{color:var(--cream)}
+.hero h1{font-size:clamp(52px,11vw,132px);font-weight:900;font-stretch:78%;line-height:.9;letter-spacing:-.01em;text-transform:uppercase;margin-top:88px}
+.hero h1 span{color:var(--blue)}
+.roles{font:400 15px/1.7 var(--mono);color:var(--cream);margin:28px 0 0;max-width:46ch}
+.roles b{color:var(--blue);font-weight:400;padding:0 6px}
+.hero .go{display:inline-flex;align-items:center;gap:10px;margin-top:40px;font:600 14px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1px solid var(--line);padding:14px 18px;border-radius:2px}
+.hero .go:hover{border-color:var(--blue)}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <span></span>
+      <nav><a href="#about">About</a><a href="#work">Work</a><a href="#tools">Tools</a><a href="#contact">Contact</a></nav>
+    </div>
+    <p class="eyebrow" style="margin:64px 0 0">Portfolio</p>
+    <h1 style="margin-top:18px">Alvin T. <span>Apuada</span></h1>
+    <p class="roles">AI video creator<b>/</b>YouTube content creator<b>/</b>scriptwriter<b>/</b>video editor</p>
+    <a class="go" href="#work">See the work <span aria-hidden="true">↓</span></a>
+  </div>
+</header>
+
+<style>
+.about .wrap{padding-top:72px;padding-bottom:72px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:56px}
+.photo{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border:1px solid var(--line);border-radius:2px;background:var(--deep)}
+.rows{display:grid;gap:0}
+.row{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:24px;padding:26px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row p{margin:0;max-width:60ch}
+.row ul{margin:12px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:6px 24px}
+.row li{padding-left:16px;position:relative}
+.row li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--blue)}
+@media (max-width:760px){.about .wrap{grid-template-columns:1fr;gap:32px}.photo{max-width:260px}.row{grid-template-columns:1fr;gap:10px}}
+</style>
+<section class="about" id="about">
+  <div class="wrap">
+    <img class="photo" src="p/alvin.jpg" alt="Portrait of Alvin T. Apuada" width="600" height="600">
+    <div class="rows">
+      <div class="row">
+        <span class="eyebrow">Bio</span>
+        <p>I make short video ads with AI tools and long-form content for YouTube, mainly documentary and storytelling videos. I am also a scriptwriter: I write the script, plan the shots, generate the footage, record the voiceover and edit the final cut with captions and sound.</p>
+      </div>
+      <div class="row">
+        <span class="eyebrow">What I do</span>
+        <div>
+          <p>Short ads for Reels, TikTok and Meta, and long-form videos for YouTube:</p>
+          <ul>
+            <li>UGC-style AI product videos</li>
+            <li>Story and lifestyle ads</li>
+            <li>VSLs with voiceover</li>
+            <li>Character animation ads</li>
+            <li>Podcast-style clips</li>
+            <li>YouTube documentary videos</li>
+            <li>YouTube storytelling videos</li>
+            <li>Scriptwriting and hook variations</li>
+            <li>Captions and sound mix</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.work{background:var(--deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.work .wrap{padding-top:72px;padding-bottom:40px}
+.work h2{font-size:clamp(40px,7vw,76px);font-weight:900;font-stretch:80%;line-height:1;text-transform:uppercase}
+.note{color:var(--mute);margin:14px 0 0;max-width:60ch;font-size:15px}
+.cat{padding:44px 0;border-top:1px solid var(--line);margin-top:44px}
+.cat header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.cat h3{font-size:clamp(24px,3.4vw,34px);font-weight:800;font-stretch:84%;font-style:italic;text-transform:uppercase}
+.cat header span{font:400 13px/1 var(--mono);color:var(--mute)}
+.cat > p{color:var(--mute);margin:8px 0 0;max-width:62ch;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px;margin-top:26px}
+.card{margin:0;min-width:0}
+.card video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;border:1px solid var(--line);border-radius:10px}
+.card figcaption{padding:12px 2px 0}
+.card b{display:block;font:600 15px/1.3 var(--body)}
+.card small{display:block;color:var(--mute);font:400 12.5px/1.5 var(--mono);margin-top:4px}
+</style>
+<section class="work" id="work">
+  <div class="wrap">
+    <h2>My work</h2>
+    <p class="note">Sample ads made for this portfolio. The brands and products are invented. Press play on any card.</p>
+
+    <div class="cat">
+      <header><h3>UGC AI videos</h3><span>2 videos</span></header>
+      <p>An AI presenter talks to the camera, shows the product and reacts, the way a customer would film it on a phone.</p>
+      <div class="grid">
+        <figure class="card"><video controls playsinline preload="none" poster="p/dustbee.jpg" src="v/dustbee.mp4"></video><figcaption><b>DUSTBEE mini vacuum</b><small>Unboxing and demo · 10 s</small></figcaption></figure>
+        <figure class="card"><video controls playsinline preload="none" poster="p/lumea.jpg" src="v/lumea.mp4"></video><figcaption><b>LUMÉA glow serum</b><small>Selfie testimonial · 10 s</small></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="cat">
+      <header><h3>UGC lifestyle videos</h3><span>3 videos</span></header>
+      <p>Three-scene stories told with on-screen text and no dialogue.</p>
+      <div class="grid">
+        <figure class="card"><video controls playsinline preload="none" poster="p/keys.jpg" src="v/keys.mp4"></video><figcaption><b>The Keys</b><small>Waitress to homeowner · 10 s</small></figcaption></figure>
+        <figure class="card"><video controls playsinline preload="none" poster="p/hallway.jpg" src="v/hallway.mp4"></video><figcaption><b>Same Hallway</b><small>Janitor to nurse · 10 s</small></figcaption></figure>
+        <figure class="card"><video controls playsinline preload="none" poster="p/napkin.jpg" src="v/napkin.mp4"></video><figcaption><b>The Napkin</b><small>Food cart to bakery · 10 s</small></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="cat">
+      <header><h3>VSL videos</h3><span>2 videos</span></header>
+      <p>Problem, product and payoff, cut to a voiceover with timed captions.</p>
+      <div class="grid">
+        <figure class="card"><video controls playsinline preload="none" poster="p/steamo.jpg" src="v/steamo.mp4"></video><figcaption><b>STEAMO handheld steamer</b><small>4 clips, voiceover · 32 s</small></figcaption></figure>
+        <figure class="card"><video controls playsinline preload="none" poster="p/gappo.jpg" src="v/gappo.mp4"></video><figcaption><b>GAPPO seat gap filler</b><small>5 clips, voiceover · 27 s</small></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="cat">
+      <header><h3>Character animation</h3><span>1 video</span></header>
+      <p>A 3D animated character presents the product.</p>
+      <div class="grid">
+        <figure class="card"><video controls playsinline preload="none" poster="p/kodo.jpg" src="v/kodo.mp4"></video><figcaption><b>Kodo the yeti for NORDO cold brew</b><small>Character spot · 10 s</small></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="cat">
+      <header><h3>Podcast style</h3><span>1 video</span></header>
+      <p>A studio talking-head clip with large word-by-word captions.</p>
+      <div class="grid">
+        <figure class="card"><video controls playsinline preload="none" poster="p/podcast.jpg" src="v/podcast.mp4"></video><figcaption><b>Answer the phone</b><small>Podcast clip · 9 s</small></figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tools .wrap{padding-top:72px;padding-bottom:72px}
+.tools h2,.contact h2{font-weight:900;font-stretch:80%;text-transform:uppercase;line-height:1}
+.tools h2{font-size:clamp(30px,4.6vw,48px)}
+.tools .lede{color:var(--mute);max-width:60ch;margin:14px 0 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px;margin-top:36px;max-width:720px}
+.cols h3{font:600 13px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.cols ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.cols li{border-bottom:1px solid var(--line);padding-bottom:8px}
+</style>
+<section class="tools" id="tools">
+  <div class="wrap">
+    <h2>Tools I use</h2>
+    <p class="lede">AI tools for scripts, footage and voice, then a normal edit for pacing, captions and sound.</p>
+    <div class="cols">
+      <div><h3>AI platforms</h3><ul><li>Google Flow (Omni, Veo)</li><li>ElevenLabs</li><li>Claude</li><li>ChatGPT</li><li>Higgsfield</li><li>Kling</li><li>HeyGen</li><li>Grok</li></ul></div>
+      <div><h3>Editing</h3><ul><li>CapCut</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--deep);border-top:1px solid var(--line)}
+.contact .wrap{padding-top:80px;padding-bottom:56px}
+.contact h2{font-size:clamp(44px,9vw,104px)}
+.contact h2 span{color:var(--blue)}
+.reach{display:grid;gap:0;margin-top:36px;font:400 16px/1.5 var(--mono)}
+.reach > *{display:grid;grid-template-columns:minmax(0,110px) minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line);text-decoration:none;max-width:560px;overflow-wrap:anywhere}
+.reach > *:last-child{border-bottom:1px solid var(--line)}
+.reach i{font-style:normal;color:var(--blue);font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding-top:3px}
+.reach a:hover span{color:var(--blue)}
+.foot{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);color:var(--mute);font:400 13px/1.5 var(--mono);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2 style="margin-top:18px">Let's make your <span>next ad.</span></h2>
+    <div class="reach">
+      <a href="mailto:alvinskiee14344@yahoo.com"><i>Email</i><span>alvinskiee14344@yahoo.com</span></a>
+      <a href="tel:+639563008487"><i>Phone</i><span>+63 956 300 8487</span></a>
+      <div><i>Discord</i><span>oragon69</span></div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var vids = Array.prototype.slice.call(document.querySelectorAll('video'));
+  vids.forEach(function(v){
+    v.addEventListener('play', function(){
+      vids.forEach(function(o){ if(o !== v && !o.paused){ o.pause(); } });
+    });
+  });
+})();
+</script>
+</body>
+</html>
