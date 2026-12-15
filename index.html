@@ -27,7 +27,8 @@ a{color:inherit}
 <body>
 
 <style>
-.hero{background:var(--deep);border-bottom:1px solid var(--line)}
+.hero{background:linear-gradient(90deg,rgba(7,21,39,.90) 0%,rgba(7,21,39,.62) 42%,rgba(7,21,39,.08) 72%,rgba(7,21,39,0) 100%),linear-gradient(0deg,rgba(7,21,39,.85) 0%,rgba(7,21,39,0) 26%),var(--deep) url(p/hero.jpg) right center/cover no-repeat;border-bottom:1px solid var(--line)}
+@media (max-width:760px){.hero{background:linear-gradient(180deg,rgba(7,21,39,.86) 0%,rgba(7,21,39,.70) 55%,rgba(7,21,39,.92) 100%),var(--deep) url(p/hero.jpg) 82% center/cover no-repeat}}
 .hero .wrap{padding-top:28px;padding-bottom:72px}
 .brand{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font:600 15px/1 var(--mono)}
 .brand .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--blue);margin-left:3px}
