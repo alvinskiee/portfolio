@@ -112,7 +112,8 @@ a{color:inherit}
 .card figcaption{padding:12px 2px 0}
 .card b{display:block;font:600 15px/1.3 var(--body)}
 .card small{display:block;color:var(--mute);font:400 12.5px/1.5 var(--mono);margin-top:4px}
-.wide{margin:26px 0 0;max-width:960px}
+.wides{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:26px;margin-top:26px}
+.wide{margin:0;min-width:0}
 .wide iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:10px;background:#000}
 .wide figcaption{padding:12px 2px 0}
 .wide b{display:block;font:600 15px/1.3 var(--body)}
@@ -176,9 +177,12 @@ a{color:inherit}
     </div>
 
     <div class="cat">
-      <header><h3>Documentary <b>videos</b></h3><span>1 video</span></header>
-      <p>Long-form history storytelling, told on animated maps.</p>
-      <figure class="wide"><iframe src="https://drive.google.com/file/d/1gH4Wjkm9gWgEf-noVBrIKjCemEynZ75Y/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Napoleon map documentary"></iframe><figcaption><b>How Did Napoleon Conquer Europe, and Why Did Russia Destroy Him?</b></figcaption></figure>
+      <header><h3>Documentary <b>videos</b></h3><span>2 videos</span></header>
+      <p>Long-form storytelling: history on animated maps and true unexplained cases.</p>
+      <div class="wides">
+        <figure class="wide"><iframe src="https://drive.google.com/file/d/1gH4Wjkm9gWgEf-noVBrIKjCemEynZ75Y/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Napoleon map documentary"></iframe><figcaption><b>How Did Napoleon Conquer Europe, and Why Did Russia Destroy Him?</b></figcaption></figure>
+        <figure class="wide"><iframe src="https://drive.google.com/file/d/1EIZ0GVp_CG7GuHUXhhy204LVQOMcU7bp/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Falcon Lake 1967 documentary"></iframe><figcaption><b>A Mechanic Said He Touched a Landed UFO in 1967. His Burned Shirt Is Still Kept in an Archive</b></figcaption></figure>
+      </div>
     </div>
   </div>
 </section>
