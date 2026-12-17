@@ -102,8 +102,8 @@ a{color:inherit}
 .work h2{font-size:clamp(40px,7vw,76px);font-weight:900;font-stretch:80%;line-height:1;text-transform:uppercase}
 .note{color:var(--mute);margin:14px 0 0;max-width:60ch;font-size:15px}
 .cat{padding:44px 0;border-top:1px solid var(--line);margin-top:44px}
-.cat header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
-.cat h3{font-size:clamp(24px,3.4vw,34px);font-weight:800;font-stretch:84%;font-style:italic;text-transform:uppercase}
+.cat header{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.cat h3{font-size:clamp(38px,6.4vw,68px);font-weight:900;font-stretch:75%;font-style:italic;text-transform:uppercase;line-height:.92;letter-spacing:-.01em;color:var(--cream);text-shadow:0 4px 18px rgba(0,0,0,.45);position:relative;padding-bottom:16px}.cat h3 b{color:var(--blue);font-weight:900}.cat h3::after{content:'';position:absolute;left:0;bottom:0;width:72px;height:6px;background:var(--blue);border-radius:3px}
 .cat header span{font:400 13px/1 var(--mono);color:var(--mute)}
 .cat > p{color:var(--mute);margin:8px 0 0;max-width:62ch;font-size:15px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px;margin-top:26px}
@@ -119,7 +119,7 @@ a{color:inherit}
     <p class="note">Sample ads made for this portfolio. The brands and products are invented. Press play on any card.</p>
 
     <div class="cat">
-      <header><h3>UGC AI videos</h3><span>4 videos</span></header>
+      <header><h3>UGC AI <b>videos</b></h3><span>4 videos</span></header>
       <p>An AI presenter talks to the camera, shows the product and reacts, the way a customer would film it on a phone.</p>
       <div class="grid">
         <figure class="card"><video controls playsinline preload="none" poster="p/lindra.jpg" src="v/lindra-v2.mp4"></video><figcaption><b>LINDRA wrap dress</b></figcaption></figure>
@@ -130,7 +130,7 @@ a{color:inherit}
     </div>
 
     <div class="cat">
-      <header><h3>UGC lifestyle videos</h3><span>4 videos</span></header>
+      <header><h3>UGC lifestyle <b>videos</b></h3><span>4 videos</span></header>
       <p>Short stories and single-scene hooks told with on-screen text and no dialogue.</p>
       <div class="grid">
         <figure class="card"><video controls playsinline preload="none" poster="p/keys.jpg" src="v/keys.mp4"></video><figcaption><b>The Keys</b></figcaption></figure>
@@ -141,7 +141,7 @@ a{color:inherit}
     </div>
 
     <div class="cat">
-      <header><h3>VSL videos</h3><span>3 videos</span></header>
+      <header><h3>VSL <b>videos</b></h3><span>3 videos</span></header>
       <p>Problem, product and payoff, told by voiceover or an on-camera presenter with timed captions.</p>
       <div class="grid">
         <figure class="card"><video controls playsinline preload="none" poster="p/steamo.jpg" src="v/steamo-v2.mp4"></video><figcaption><b>STEAMO handheld steamer</b></figcaption></figure>
@@ -151,7 +151,7 @@ a{color:inherit}
     </div>
 
     <div class="cat">
-      <header><h3>Character animation</h3><span>3 videos</span></header>
+      <header><h3>Character <b>animation</b></h3><span>3 videos</span></header>
       <p>A 3D animated character tells the story and presents the product, with real-world cutaways.</p>
       <div class="grid">
         <figure class="card"><video controls playsinline preload="none" poster="p/bolt.jpg" src="v/bolt.mp4"></video><figcaption><b>Bolt the robot for VOLTA power bank</b></figcaption></figure>
@@ -161,7 +161,7 @@ a{color:inherit}
     </div>
 
     <div class="cat">
-      <header><h3>Podcast style</h3><span>1 video</span></header>
+      <header><h3>Podcast <b>style</b></h3><span>1 video</span></header>
       <p>A studio host talks through the products, with product cards and scores on screen.</p>
       <div class="grid">
         <figure class="card"><video controls playsinline preload="none" poster="p/gleamo.jpg" src="v/gleamo.mp4"></video><figcaption><b>GLEAMO whitening pen ranking</b></figcaption></figure>
